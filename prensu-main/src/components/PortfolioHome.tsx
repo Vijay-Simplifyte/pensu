@@ -741,45 +741,60 @@ export default function PortfolioHome() {
                   </small>
                   <ul>
                     <li>
-                      Web Technologies, Software Engineering, DBMS,
-                      Human-Computer Interaction.
+                      Web Technologies, Software Engineering, Database Management
+                      Systems, and Human-Computer Interaction.
+                    </li>
+                    <li>
+                      Languages studied: HTML, CSS, JavaScript, Java, PHP,
+                      PL/SQL, C#.NET.
                     </li>
                   </ul>
+                </div>
+
+                <h3>Design principles</h3>
+                <div className="principles">
+                  {PROFILE_DATA.principles.map((p) => (
+                    <div className="principle-card" key={p.title}>
+                      <strong className="principle-title">{p.title}</strong>
+                      <p>{p.desc}</p>
+                    </div>
+                  ))}
                 </div>
               </div>
 
               <div>
                 <h3 style={{ marginTop: 0 }}>UI/UX</h3>
                 <div className="sk">
-                  <span>Website UI</span>
-                  <span>Landing pages</span>
-                  <span>Mobile screens</span>
-                  <span>Wireframing</span>
-                  <span>Prototyping</span>
-                  <span>Figma Auto Layout</span>
-                  <span>Visual hierarchy</span>
+                  {PROFILE_DATA.skillsUIUX.map((s) => (
+                    <span key={s}>{s}</span>
+                  ))}
                 </div>
                 <h3>Graphic and brand</h3>
                 <div className="sk">
-                  <span>Social media</span>
-                  <span>Posters</span>
-                  <span>Brochures</span>
-                  <span>Visiting cards</span>
-                  <span>ID cards</span>
-                  <span>Book covers</span>
-                  <span>Standees</span>
-                  <span>Logos</span>
+                  {(PROFILE_DATA.skillsGraphic ?? []).map((s) => (
+                    <span key={s}>{s}</span>
+                  ))}
                 </div>
                 <h3>Tools</h3>
                 <div className="sk">
-                  <span>Figma</span>
-                  <span>Canva</span>
-                  <span>Photoshop</span>
-                  <span>Lovable</span>
-                  <span>Google Stitch</span>
-                  <span>Framer</span>
-                  <span>Ideogram</span>
-                  <span>Brandmark</span>
+                  {(PROFILE_DATA.skillsTools ?? []).map((s) => (
+                    <span key={s}>{s}</span>
+                  ))}
+                </div>
+                <h3>
+                  Frontend Fundamentals{" "}
+                  <span className="sk-label-mute">— foundational knowledge</span>
+                </h3>
+                <div className="sk">
+                  {PROFILE_DATA.skillsTechnical.slice(0, 7).map((s) => (
+                    <span key={s}>{s}</span>
+                  ))}
+                </div>
+                <h3>Collaboration</h3>
+                <div className="sk">
+                  {PROFILE_DATA.skillsSoft.map((s) => (
+                    <span key={s}>{s}</span>
+                  ))}
                 </div>
               </div>
             </div>

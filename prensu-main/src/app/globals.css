@@ -358,11 +358,13 @@ a {
   max-width: 1080px;
   margin: 0 auto;
   padding: 0 84px 80px 28px;
+  overflow-x: hidden;
 }
 
 .ps-shell .page {
   display: block;
   padding-top: 110px;
+  overflow-x: hidden;
 }
 
 .ps-shell #home.page {
@@ -1064,9 +1066,63 @@ a {
   gap: 48px;
 }
 
+/* prevent grid children from blowing out their track width */
+.ps-shell .ab > div {
+  min-width: 0;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
 .ps-shell .ab h3 {
-  font-size: 26px;
-  margin: 34px 0 12px;
+  font-size: 22px;
+  margin: 32px 0 12px;
+}
+
+/* muted inline label next to h3 (e.g. "Frontend Fundamentals — foundational knowledge") */
+.ps-shell .sk-label-mute {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--mute);
+  letter-spacing: 0;
+}
+
+/* Design-principles cards */
+.ps-shell .principles {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.ps-shell .principle-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg, 16px);
+  padding: 18px 20px;
+  min-width: 0;
+  overflow: hidden;
+  transition: border-color var(--transition-fast, 0.15s), box-shadow var(--transition-fast, 0.15s);
+}
+
+.ps-shell .principle-card:hover {
+  border-color: var(--acc2);
+  box-shadow: 0 4px 18px -6px rgba(91, 61, 245, 0.18);
+}
+
+.ps-shell .principle-title {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--acc);
+  margin-bottom: 6px;
+  font-family: var(--font-display), "Bricolage Grotesque", var(--font-sans), sans-serif;
+}
+
+.ps-shell .principle-card p {
+  font-size: 15px;
+  color: var(--mute);
+  line-height: 1.6;
+  margin: 0;
 }
 
 .ps-shell .ab p+p {
@@ -1076,21 +1132,26 @@ a {
 .ps-shell .tl {
   border-left: 3px solid var(--acc);
   padding-left: 20px;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .ps-shell .tl b {
   font-size: 19px;
+  word-break: break-word;
 }
 
 .ps-shell .tl small {
   display: block;
   color: var(--mute);
+  word-break: break-word;
 }
 
 .ps-shell .tl ul {
   margin: 10px 0 0 18px;
   color: var(--mute);
   font-size: 15px;
+  word-break: break-word;
 }
 
 .ps-shell .sk {
@@ -1177,6 +1238,11 @@ a {
   .ps-shell .ab {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+
+  /* right column (skills) gets spacing from the left column content above it */
+  .ps-shell .ab > div:last-child {
+    margin-top: 36px;
   }
 
   .ps-shell>header {
