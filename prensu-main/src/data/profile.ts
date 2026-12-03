@@ -2,7 +2,7 @@ import type { ProfileData } from "@/types/portfolio";
 import { SITE_URL } from "@/lib/site";
 
 export const PROFILE_DATA: ProfileData = {
-  name: "Prensu Sonkar",
+  name: "Pensu Sonkar",
   title: "UI/UX Designer",
   location: "Bhavnagar, Gujarat, India",
   city: "Bhavnagar, Gujarat, India",

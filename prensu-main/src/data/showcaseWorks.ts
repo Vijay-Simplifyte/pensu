@@ -31,7 +31,7 @@ export const SHOWCASE_WORKS: ShowcaseWork[] = [
   },
   {
     c: "Social media post",
-    t: "Prensu – Personal Introduction",
+    t: "Pensu – Personal Introduction",
     d: "A modern personal branding design featuring bold typography, vibrant red gradients, and a glassmorphism-inspired layout to create a distinctive designer identity.",
     imgs: [
       { src: "/projects/1. Social media post/2. Prensu – Personal Introduction.png", w: 1200, h: 1200 },

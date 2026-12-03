@@ -46,7 +46,7 @@ const fontMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Prensu Sonkar — UI/UX Designer",
+  title: "Pensu Sonkar — UI/UX Designer",
   description: SITE_DESCRIPTION,
   applicationName: `${SITE_NAME} Portfolio`,
   authors: [{ name: SITE_NAME, url: SITE_URL }],
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   keywords: [
     "UI/UX Designer",
     "Product Designer",
-    "Prensu Sonkar",
+    "Pensu Sonkar",
     "Simplifyte",
     "Figma",
     "Wireframing",

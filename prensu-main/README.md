@@ -1,4 +1,4 @@
-# Prensu Sonkar — UI/UX Designer Portfolio
+# Pensu Sonkar — UI/UX Designer Portfolio
 
 A modern, high-performance UI/UX design portfolio web application showcasing 8 comprehensive case studies, interactive prototype simulators, design systems, and an ATS-friendly printable A4 resume.
 

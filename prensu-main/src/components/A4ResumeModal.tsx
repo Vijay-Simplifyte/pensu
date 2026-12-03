@@ -51,7 +51,7 @@ export default function A4ResumeModal({ isOpen, onClose }: A4ResumeModalProps) {
         remaining -= A4_H;
         page++;
       }
-      pdf.save("Prensu-Sonkar-Resume.pdf");
+      pdf.save("Pensu-Sonkar-Resume.pdf");
     } catch (err) {
       console.error("PDF generation failed", err);
     } finally {

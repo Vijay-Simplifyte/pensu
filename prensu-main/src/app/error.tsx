@@ -25,7 +25,7 @@ export default function GlobalError({
         An unexpected error occurred.
       </h1>
       <p style={{ color: "var(--text-secondary)", maxWidth: "480px", lineHeight: 1.6 }}>
-        Please try again. If the problem continues, contact Prensu directly by email.
+        Please try again. If the problem continues, contact Pensu directly by email.
       </p>
       <button type="button" onClick={reset} className="btn btn-primary">
         Try Again

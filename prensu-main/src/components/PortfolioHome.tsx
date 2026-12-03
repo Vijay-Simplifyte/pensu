@@ -22,7 +22,7 @@ import {
 type PageName = "home" | "projects" | "about";
 
 const PAGE_NAMES: PageName[] = ["home", "projects", "about"];
-const HERO_WORDS = ["Prensu", "Sonkar"];
+const HERO_WORDS = ["Pensu", "Sonkar"];
 
 export default function PortfolioHome() {
   const [activePage, setActivePage] = useState<PageName>("home");
@@ -261,7 +261,7 @@ export default function PortfolioHome() {
     []
   );
 
-  // Build hero letter indices sequentially across ["Prensu", "Sonkar"]
+  // Build hero letter indices sequentially across ["Pensu", "Sonkar"]
   const heroWordsWithIndices = useMemo(() => {
     let charIndex = 0;
     return HERO_WORDS.map((word) => ({
@@ -524,7 +524,7 @@ export default function PortfolioHome() {
                 </path>
               </svg>
 
-              <h1 id="name" aria-label="Prensu Sonkar">
+              <h1 id="name" aria-label="Pensu Sonkar">
                 {heroWordsWithIndices.map(({ word, letters }) => (
                   <span key={word} className="w" aria-hidden="true">
                     {letters.map(({ letter, index }) => (
